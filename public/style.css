@@ -13,8 +13,9 @@ body {
 }
 
 .chat-container {
-  width: 400px;
-  height: 600px;
+  width: 700px;
+  height: 85vh;
+  max-height: 900px;
   background: #fff;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
@@ -26,25 +27,43 @@ body {
 .chat-header {
   background: #4a4ae0;
   color: #fff;
-  padding: 16px;
+  padding: 20px;
   font-weight: bold;
-  text-align: center;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#clearBtn {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#clearBtn:hover {
+  background: rgba(255,255,255,0.35);
 }
 
 .chat-messages {
   flex: 1;
-  padding: 12px;
+  padding: 20px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 14px;
 }
 
 .message {
-  padding: 10px 14px;
-  border-radius: 12px;
-  max-width: 75%;
-  line-height: 1.4;
+  padding: 14px 18px;
+  border-radius: 14px;
+  max-width: 70%;
+  line-height: 1.5;
+  font-size: 16px;
 }
 
 .message.user {
@@ -62,46 +81,29 @@ body {
 .chat-input-area {
   display: flex;
   border-top: 1px solid #ddd;
-  padding: 10px;
-  gap: 8px;
+  padding: 16px;
+  gap: 10px;
 }
 
 #userInput {
   flex: 1;
-  padding: 10px;
+  padding: 14px;
   border: 1px solid #ccc;
-  border-radius: 6px;
+  border-radius: 8px;
+  font-size: 16px;
 }
 
 #sendBtn {
-  padding: 10px 16px;
+  padding: 14px 24px;
   background: #4a4ae0;
   color: #fff;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
+  font-size: 16px;
 }
 
 #sendBtn:disabled {
   background: #aaa;
   cursor: not-allowed;
-}
-.chat-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-#clearBtn {
-  background: rgba(255,255,255,0.2);
-  color: #fff;
-  border: none;
-  padding: 6px 12px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 13px;
-}
-
-#clearBtn:hover {
-  background: rgba(255,255,255,0.35);
 }
